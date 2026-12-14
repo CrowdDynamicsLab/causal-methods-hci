@@ -39,6 +39,7 @@ The notebooks use relative paths. Keep the layout of the repository:
 - `cs598_stats.py`: the course's helper functions (a highest density interval, model comparison, trace plots, and a sampler that compiles once for loops of fits). Each notebook imports the file as `cs`.
 - `rethinking-numpyro/data/`: the data files that the notebooks read.
 - `figs/lectN/`: the diagrams that the notebooks show; a run of a notebook also saves the notebook's figures there.
+- `studies/`: scripts of larger studies that a notebook reports and that take too long for a notebook. At present there is one, `sbc_coverage_1200.py`, the 1,200 simulations behind Section 5 of `lecture_04b_simulation_based_calibration.ipynb`; run the script from the `studies` folder (about 10 minutes).
 
 With other versions of the packages the notebooks may still run, and their numbers may then differ slightly from the stored output.
 
