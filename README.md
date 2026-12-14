@@ -48,4 +48,4 @@ The data files in `rethinking-numpyro/data/` come from Du Phan's NumPyro transla
 
 ## License
 
-The license for the notebooks' code and text will be added here shortly. The data files keep the terms of their sources, named above.
+The code (the code cells of the notebooks and `cs598_stats.py`) is under the MIT License, in the file [`LICENSE`](LICENSE). The text of the notebooks, their figures and the diagrams are under the Creative Commons Attribution 4.0 International License (CC BY 4.0); the file [`LICENSE-TEXT.md`](LICENSE-TEXT.md) gives the terms and a suitable credit. The data files keep the terms of their sources, named above.
