@@ -24,7 +24,9 @@ Students of the course run the notebooks in PrairieLearn workspaces, which have 
 | 5. First causal steps | [`lecture_05a_kung_height_weight.ipynb`](lecture_05/lecture_05a_kung_height_weight.ipynb) | A Linear Regression of Weight on Height for the !Kung San Adults |
 | 5. First causal steps | [`lecture_05b_causal_sex_height_weight.ipynb`](lecture_05/lecture_05b_causal_sex_height_weight.ipynb) | Sex, Height and Weight: Two Causal Models Tested on Synthetic Data |
 | 5. First causal steps | [`lecture_05c_total_vs_direct_effects.ipynb`](lecture_05/lecture_05c_total_vs_direct_effects.ipynb) | Sex, Height and Weight: Total and Direct Effects in the !Kung Data |
+| 6. Elemental confounds | [`lecture_06a_causal_dags_intro.ipynb`](lecture_06/lecture_06a_causal_dags_intro.ipynb) | Causal DAGs and Confounding |
 | 6. Elemental confounds | [`lecture_06b_waffle_divorce_confounding.ipynb`](lecture_06/lecture_06b_waffle_divorce_confounding.ipynb) | The Waffle House Paradox — Confounding in Real Data |
+| 6. Elemental confounds | [`lecture_06c_pipes_colliders_descendants.ipynb`](lecture_06/lecture_06c_pipes_colliders_descendants.ipynb) | Pipes, Colliders and Descendants |
 
 Every notebook is stored with the printed output and the figures of its run. Thus you can read a notebook without running the code. We add the notebooks of later lectures during the term.
 
