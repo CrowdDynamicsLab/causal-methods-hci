@@ -1,0 +1,46 @@
+# CS 598: Causal Methods for HCI
+# Requirements for Bayesian inference and MCMC lecture notebooks
+#
+# Updated 25 September 2026: the notebooks were ported to the current stack
+# (ArviZ 1.0, JAX 0.9, NumPyro 0.20) and re-run. The earlier pins (numpyro
+# 0.18.0, jax 0.4.38, arviz 0.23.1, numpy 1.26.4, matplotlib 3.9.2) are in the
+# git history. ArviZ 1 dropped WAIC, renamed summary's hdi_prob to ci_prob
+# with ci_kind, and changed loo, compare and plot_trace; cs598_stats.py at the
+# repository root supplies the course's versions of those (and a true HDI).
+#
+# Updated again 25 September 2026: ArviZ 1.3, NumPyro 0.22 and JAX 0.10, and the
+# notebooks re-run. arviz-stats 1.3.3 fixes az.summary(ci_kind="hdi"), which in
+# 1.0.0 computed the equal-tailed interval under the HDI label, so the notebooks
+# call az.summary again. NumPyro 0.20 does not run on JAX 0.10, so the two move
+# together. PyPI has no JAX builds for Intel Macs after 0.4.38; on an Intel Mac,
+# install jax, jaxlib and numpyro from conda-forge:
+#   conda install -c conda-forge jax=0.10.2 jaxlib=0.10.2 numpyro=0.22.0
+
+# Probabilistic Programming & MCMC
+numpyro==0.22.0
+jax==0.10.2
+jaxlib==0.10.2
+
+# MCMC Diagnostics and Visualization (ArviZ 1 is split into three packages)
+arviz==1.3.0
+arviz-base==1.3.1
+arviz-stats==1.3.3
+arviz-plots==1.3.1
+xarray==2026.4.0
+
+# Core Scientific Computing
+numpy==2.4.3
+scipy==1.17.1
+pandas==3.0.2
+
+# Visualization
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Optional: For DAG visualization (from rethinking-numpyro reference)
+# networkx>=3.0
+# daft>=0.1.2
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0

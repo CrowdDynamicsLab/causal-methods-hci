@@ -1,0 +1,6 @@
+# figures that a run of a notebook saves
+figs/**/*.pdf
+figs/**/*.png
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
